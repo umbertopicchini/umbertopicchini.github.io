@@ -21,6 +21,7 @@ Interested in **Bayesian methods**? Check out [this page](bayes)!
 
 **News**
 
+- December 2026: New paper: [Exponentially Tilted SBI and Splitting Methods for Conditionally Affine Square-Root Diffusions](https://arxiv.org/abs/2612.00208).
 - October 2026: New paper: [Amortized ratio-estimation importance sampling and localized simulation-based calibration for intractable likelihoods](https://arxiv.org/abs/2609.39712).
 - March 2026: Our paper got published on Statistics and Computing! [Simulation-based inference for stochastic nonlinear mixed-effects models with applications in systems biology](https://link.springer.com/epdf/10.1007/s11222-026-10850-8?sharing_token=IRF6kxpvDNXjlT62X5IAv_e4RwlQNchNByi7wbcMAY5xzQDif9uUKqgb900cc5HM8e8-_e4-w_BJUD02gVH3jOzP87ZkDsTd9VpVt2iFi5-73yP2Hawl7EpthNvy4fDDLserxVIHMT37X_qSPqCLbjlmZhmHhjLNI9RmmJmWlGc%3D).
 - I am co-organizer for the [Dynstoch 2026](https://dynstoch2026.pages.dev/) conference. 
@@ -33,11 +34,5 @@ Interested in **Bayesian methods**? Check out [this page](bayes)!
 - January 2025: I have been promoted to Full Professor! ([Inauguration Lecture](https://www.chalmers.se/en/current/calendar/mv-inauguration-lecture-umberto-picchini/) on 21st February).
 - January 2025: I am now an Associate Editor for the [Scandinavian Journal of Statistics](https://onlinelibrary.wiley.com/journal/14679469).
 - January 2025: [Henrik Häggström](https://www.chalmers.se/en/persons/henhagg/) has started a PhD with Marija Cvijovic and myself. He will work on stochastic modeling and inference for Systems Biology.
-- Sept 2024: accepted in Bayesian Analysis, [Towards Data-Conditional Simulation for ABC Inference in Stochastic Differential Equations](https://doi.org/10.1214/24-BA1467).
-- June 2024: accepted in Transactions on Machine Learning Research, [Fast, accurate and lightweight sequential simulation-based inference using Gaussian locally linear mappings](https://openreview.net/forum?id=Q0nzpRcwWn).
-- May 2024: accepted in Bayesian Analysis, [Guided sequential ABC schemes for intractable Bayesian models](https://doi.org/10.1214/24-BA1451).
-- March 2024: New paper: [Fast, accurate and lightweight sequential simulation-based inference using Gaussian locally linear mappings](https://arxiv.org/abs/2403.07454).
-- Oct 2023: New paper: [Towards Data-Conditional Simulation for ABC Inference in Stochastic Differential Equations](https://arxiv.org/abs/2310.10329).
-- July 2023: Accepted in Statistics in Medicine, [Statistical modeling of diabetic neuropathy: Exploring the dynamics of nerve mortality](https://arxiv.org/abs/2302.06374).
 
 [Older news](oldnews)
